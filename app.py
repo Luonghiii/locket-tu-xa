@@ -233,7 +233,7 @@ class QueueManager:
                     self.client_requests[client_id]["status"] = "completed"
                     self.client_requests[client_id]["result"] = {
                         "success": True,
-                        "msg": f"Purchase {gold_entitlement.get('product_identifier')} for {username} successfully!",
+                        "msg": "Đã kích hoạt thành công Locket gold từ máy chủ!",
                     }
             else:
                 raise Exception(
